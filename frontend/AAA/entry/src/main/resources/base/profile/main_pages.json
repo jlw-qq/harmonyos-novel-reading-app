@@ -1,0 +1,21 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/RegisterPage",
+    "pages/BookDetailPage",
+    "pages/CategoryPage",
+    "pages/SearchPage",
+    "pages/ReaderPage",
+    "pages/AnnouncementPage",
+    "pages/AdminLoginPage",
+    "pages/AdminPage",
+    "pages/AdminBookPage",
+    "pages/AdminUserPage",
+    "pages/AdminCategoryPage",
+    "pages/AdminAnnouncementPage",
+    "pages/UserSettingsPage",
+    "demo/Book",
+    "demo/My"
+  ]
+}
